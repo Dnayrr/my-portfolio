@@ -428,6 +428,22 @@
             color: white;
         }
 
+        /* Logo aplikasi di kartu project */
+        .project-image-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.15) 0%, rgba(124, 58, 237, 0.15) 100%);
+        }
+
+        .project-image-logo img {
+            width: auto;
+            height: 160px;
+            max-width: 100%;
+            object-fit: contain;
+            border-radius: 20px;
+        }
+
         .project-badge {
             display: inline-block;
             background: rgba(124, 58, 237, 0.15);
@@ -850,14 +866,14 @@
             <p class="section-subtitle">Some of my mobile and web development work</p>
             <div class="projects-container">
 
-                <!-- POS System (Internship Project) -->
+                <!-- OpenCash (Internship Project) -->
                 <div class="project-card">
-                    <div class="project-image project-image-placeholder">
-                        <i class="fas fa-cash-register"></i>
+                    <div class="project-image project-image-logo">
+                        <img src="https://scontent.fjog3-1.fna.fbcdn.net/v/t39.30808-1/783755855_122105520315442580_929243301766277795_n.jpg?stp=dst-jpg_tt6&cstp=mx885x885&ctp=s200x200&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEps7A6xLlWeALy_8JKfo3k1qIMvpvAQATWogy-m8BABE60C-IqBczMKFbPnfmucsczrDw6EczmGIjp43A8NDOt&_nc_ohc=Uzg9ZM1DkzoQ7kNvwEN5gbI&_nc_oc=AdqbYTrNFwDGsIaQTCL26eg8Z_UcOImHQAFKHhE7scYP8p8inLaAojllXPcvBUe_cZv-8erpSiNdnxI8gd4Hxde5&_nc_zt=24&_nc_ht=scontent.fjog3-1.fna&_nc_gid=hTAVbR15RdKTZGuxy8NnpQ&_nc_ss=723a8&oh=00_AQV0a0ULCNjhKcE-zqs5g5iBAJEwjMt2n62mgh_o_ugCCQ&oe=6B133D0C" alt="OpenCash logo">
                     </div>
                     <div class="project-content">
                         <span class="project-badge">Internship Project · Solo Developer</span>
-                        <h3>Point of Sale (POS) System</h3>
+                        <h3>OpenCash</h3>
                         <p>A Point of Sale system for a startup, built solo end-to-end: database design, a REST API with Django, and a mobile app with Flutter. Covers product and stock management, transaction recording, and sales reports. The beta version is running and the final version is currently in development.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Flutter</span>
@@ -865,7 +881,25 @@
                             <span class="tech-tag">REST API</span>
                             <span class="tech-tag">PostgreSQL</span>
                         </div>
-                        <span class="btn github-btn maintenance-btn">Private Project (Company)</span>
+                        <a href="https://opencash.id/" target="_blank" rel="noopener" class="btn github-btn">Visit Website</a>
+                    </div>
+                </div>
+
+                <!-- Jakarta Science Academy (Work Experience) -->
+                <div class="project-card">
+                    <div class="project-image project-image-logo">
+                        <img src="https://scontent.fjog3-1.fna.fbcdn.net/v/t39.30808-1/429588892_909831977504364_478741578679537127_n.jpg?stp=dst-jpg_tt6&cstp=mx829x830&ctp=s200x200&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_eui2=AeErwlKlmuFDP2ml8c4LJ-NaCond7dqjS_kKid3t2qNL-Uda3XTmjzX9jg4BfuCJ0AvFkMvFAih19vaoa-mJMFta&_nc_ohc=Dl-oWXBAzcIQ7kNvwEcTWtA&_nc_oc=AdqgFw7XF7SH4X95nOCcPLVXsjD6VDStnWk_MKpuH38_fuVNTzDnxhDpULmS_j_uRqkrQe3QuvyGM5BYChtg8zf_&_nc_zt=24&_nc_ht=scontent.fjog3-1.fna&_nc_gid=4YXUT_sQH_f-X6FJiK4UAA&_nc_ss=723a8&oh=00_AQVUcYd73UatZ18M9YAC6DVPUg6z1xCf77spd6VlyIjsRw&oe=6B13168F" alt="Jakarta Science Academy logo">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-badge">Work Experience · Flutter Developer</span>
+                        <h3>Jakarta Science Academy</h3>
+                        <p>A mobile app built with Flutter by translating UI designs from Canva and Figma into working screens. Focused on implementing the designs accurately, building reusable widgets, and keeping the layout consistent across screen sizes.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Canva</span>
+                        </div>
+                        <a href="https://www.jakartascienceacademy.com/" target="_blank" rel="noopener" class="btn github-btn">Visit Website</a>
                     </div>
                 </div>
 
